@@ -19,11 +19,13 @@
     <!-- BEREICH 1: Trailer -->
     <header class="pq-hero">
         <div class="pq-frame pq-trailer">
-            <iframe src="https://www.youtube-nocookie.com/embed/WvkMwb2uhGE?autoplay=1&mute=1&loop=1&playlist=WvkMwb2uhGE&playsinline=1&rel=0"
+            <iframe id="pq-trailer-video"
+                    src="https://www.youtube-nocookie.com/embed/WvkMwb2uhGE?autoplay=1&loop=1&playlist=WvkMwb2uhGE&playsinline=1&rel=0&enablejsapi=1"
                     title="Poly Quest Trailer"
                     allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
                     referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen></iframe>
+            <button type="button" id="pq-sound" class="pq-sound" hidden>🔊 Click for sound</button>
         </div>
 
         <div class="pq-intro">
@@ -94,27 +96,27 @@
         <div class="pq-features">
             <figure>
                 <div class="pq-frame">
-                    <video src="../assets/PolyQuest/MultiplayerSyncing.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Crossplay Multiplayer Setup (PC & Mobile) with Fishnet."></video>
+                    <video src="../assets/PolyQuest/Multiplayer.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Crossplay Multiplayer Setup (PC & Mobile) with Fishnet."></video>
                 </div>
                 <figcaption>Crossplay Multiplayer Setup (PC & Mobile) with Fishnet.</figcaption>
             </figure>
             <figure>
                 <div class="pq-frame">
-                    <video src="../assets/PolyQuest/MobileFighting.mp4" class="zoomable" autoplay muted loop playsinline data-caption="ARPG Character controller with mobile and PC controls."></video>
+                    <video src="../assets/PolyQuest/Mobile%20Controlls.mp4" class="zoomable" autoplay muted loop playsinline data-caption="ARPG Character controller with mobile and PC controls."></video>
                 </div>
                 <figcaption>ARPG Character controller with mobile and PC controls.</figcaption>
             </figure>
             <figure>
                 <div class="pq-frame">
-                    <video src="../assets/PolyQuest/Inventory.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Inventory System with automatic saving in Json Format."></video>
+                    <video src="../assets/PolyQuest/InventorySystem.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Inventory System with automatic saving in Json Format."></video>
                 </div>
                 <figcaption>Inventory System with automatic saving in Json Format.</figcaption>
             </figure>
             <figure>
                 <div class="pq-frame">
-                    <video src="../assets/PolyQuest/MainMenuLowRes.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Main Menu with Lobby System and Character Selection."></video>
+                    <video src="../assets/PolyQuest/Main%20Menu.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Main Menu with Lobby System, Character Selection and Editor."></video>
                 </div>
-                <figcaption>Main Menu with Lobby System and Character Selection.</figcaption>
+                <figcaption>Main Menu with Lobby System, Character Selection and Editor.</figcaption>
             </figure>
         </div>
 
@@ -164,6 +166,8 @@
     <div id="side-back-button" class="side-back-btn">
         <a href="../index.html">← Portfolio</a>
     </div>
+
+    <script src="../js/polyquest.js"></script>
 
 </body>
 </html>
