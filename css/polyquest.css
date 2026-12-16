@@ -37,55 +37,13 @@
     margin: 0 auto;
 }
 
-.pq-screen {
-    position: relative;
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
+/* gleiches Seitenverhältnis wie das Video (1622 x 1080), damit seitlich keine Ränder entstehen */
+.pq-trailer iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1622 / 1080;
+    border: none;
     background: url('../assets/PolyQuest/PolyQuestCover.png') center / cover;
-}
-
-/* Das YouTube-Video ist 3:2 mit schwarzen Balken. Der Player wird deshalb größer
-   als der Rahmen gezogen, sodass die Balken außerhalb liegen. */
-.pq-screen iframe {
-    position: absolute;
-    top: -9.5%;
-    left: -9.5%;
-    width: 119%;
-    height: 119%;
-    border: none;
-}
-
-/* eigene Bedienung, weil die YouTube-Leiste außerhalb des Ausschnitts läge */
-.pq-toggle {
-    position: absolute;
-    inset: 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-}
-
-.pq-controls {
-    position: absolute;
-    bottom: 22px;
-    right: 22px;
-    z-index: 3;
-    display: flex;
-    gap: 8px;
-}
-
-.pq-controls[hidden] { display: none; }
-
-.pq-controls button {
-    min-width: 42px;
-    height: 42px;
-    padding: 0 12px;
-    font-family: 'Cinzel', serif;
-    font-size: 0.95rem;
-    color: var(--pq-cream);
-    background: rgba(0, 0, 0, 0.75);
-    border: 2px solid var(--pq-gold);
-    border-radius: 4px;
-    cursor: pointer;
 }
 
 .pq-intro {
@@ -331,6 +289,4 @@
 
 @media (max-width: 500px) {
     .pq-gallery img { width: 100%; }
-    .pq-controls { bottom: 14px; right: 14px; gap: 5px; }
-    .pq-controls button { min-width: 30px; height: 28px; padding: 0 7px; font-size: 0.7rem; border-width: 1px; }
 }
