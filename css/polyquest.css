@@ -275,6 +275,12 @@
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
+/* die Karte soll in der Vorschau nicht beschnitten werden */
+.pq-gallery img[src$="Map.PNG"] {
+    object-fit: contain;
+    background: #14100d;
+}
+
 .pq-gallery img:hover {
     transform: scale(1.03);
     box-shadow: 0 0 20px rgba(212, 168, 79, 0.65);
