@@ -1,0 +1,285 @@
+/* ==========================================================================
+   POLY QUEST - eigene Projektseite (Schriften: Cinzel & EB Garamond)
+   ========================================================================== */
+
+.pq-page {
+    --accent-color: #d4a84f;
+    --accent-color-rgb: 212, 168, 79;
+    --pq-gold: #d4a84f;
+    --pq-red: #e4150f;
+    --pq-cream: #efdbc9;
+    --pq-peach: #e5b992;
+    background: #000;
+    color: var(--pq-peach);
+    font-family: 'EB Garamond', serif;
+}
+
+/* --- Bereich 1: Cover mit Trailer --- */
+.pq-hero {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    /* Platz lassen, damit das Logo im Cover über dem Video sichtbar bleibt */
+    padding: 23vw 20px 60px;
+    background: url('../assets/PolyQuest/PolyQuestCover.png') top center / 100% auto no-repeat #000;
+}
+
+.pq-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, transparent 0, rgba(0, 0, 0, 0.25) 30vw, #000 56.25vw);
+}
+
+.pq-trailer {
+    width: min(960px, 100%);
+    margin: 0 auto;
+}
+
+.pq-trailer iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    background: url('../assets/PolyQuest/PolyQuestCover.png') center / cover;
+}
+
+.pq-intro {
+    max-width: 820px;
+    margin: 50px auto 0;
+    text-align: center;
+}
+
+.pq-intro p {
+    font-size: 1.3rem;
+    line-height: 1.55;
+    margin-bottom: 18px;
+}
+
+.pq-title,
+.pq-heading {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    color: var(--pq-red);
+    text-align: center;
+    line-height: 1.15;
+}
+
+.pq-title { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+
+.pq-title span {
+    display: block;
+    font-size: 0.4em;
+    color: var(--pq-cream);
+}
+
+.pq-heading { font-size: clamp(2.4rem, 6vw, 4.5rem); }
+
+.pq-tagline {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: 1.25rem;
+    color: var(--pq-gold);
+    margin-bottom: 20px;
+}
+
+.pq-tags { justify-content: center; }
+.pq-page .meta-tag { font-family: 'Cinzel', serif; }
+
+/* Zierlinie unter den Überschriften */
+.pq-ornament {
+    position: relative;
+    width: 180px;
+    height: 1px;
+    margin: 22px auto;
+    background: linear-gradient(to right, transparent, var(--pq-gold), transparent);
+}
+
+.pq-ornament::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 9px;
+    height: 9px;
+    background: var(--pq-red);
+    border: 1px solid var(--pq-gold);
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+/* --- Bereiche mit eigenem Hintergrund und schwarzem Übergang --- */
+.pq-section {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    padding: clamp(90px, 11vw, 170px) 20px;
+    background-color: #000;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.pq-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom,
+        #000 0,
+        rgba(0, 0, 0, 0.62) clamp(120px, 18%, 320px),
+        rgba(0, 0, 0, 0.62) calc(100% - clamp(120px, 18%, 320px)),
+        #000 100%);
+}
+
+.pq-bg-world    { background-image: url('../assets/PolyQuest/Screenshots/Mycene.PNG'); }
+.pq-bg-classes  { background-image: url('../assets/PolyQuest/Screenshots/Gameplay3.PNG'); }
+.pq-bg-features { background-image: url('../assets/PolyQuest/Screenshots/Dungeon.PNG'); }
+.pq-bg-media    { background-image: url('../assets/PolyQuest/Screenshots/Mountain.PNG'); padding-bottom: 20px; }
+
+/* --- Verzierter Rahmen (Video & Bilder) --- */
+.pq-frame {
+    position: relative;
+    padding: 9px;
+    background: linear-gradient(135deg, #f0d28a 0%, #7a5422 18%, #c99b4a 38%, #4a3214 55%, #b8893c 75%, #5c3f18 90%, #e3bd70 100%);
+    box-shadow: 0 0 0 1px #1a1005, 0 18px 45px rgba(0, 0, 0, 0.75);
+}
+
+/* dunkle Fuge zwischen Rahmen und Inhalt */
+.pq-frame::before {
+    content: '';
+    position: absolute;
+    inset: 5px;
+    border: 2px solid #1a1005;
+    outline: 1px solid rgba(240, 210, 138, 0.55);
+    outline-offset: 1px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Zierknöpfe in den Ecken */
+.pq-frame::after {
+    content: '';
+    position: absolute;
+    inset: -7px;
+    pointer-events: none;
+    z-index: 2;
+    --knob: radial-gradient(circle, #fbe7ab 0 2px, #b98a3b 3px 6px, #3b270e 7px 8px, #d4a84f 9px 10px, transparent 11px);
+    background:
+        var(--knob) top left / 22px 22px no-repeat,
+        var(--knob) top right / 22px 22px no-repeat,
+        var(--knob) bottom left / 22px 22px no-repeat,
+        var(--knob) bottom right / 22px 22px no-repeat;
+}
+
+.pq-frame img,
+.pq-frame video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #000;
+}
+
+/* die Item-Übersicht darf nicht beschnitten werden */
+.pq-frame img[src$="130Items.png"] { aspect-ratio: 5 / 4; }
+
+/* --- Bild neben Text --- */
+.pq-row {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    max-width: 1150px;
+    margin: 60px auto 0;
+}
+
+.pq-row .pq-frame { z-index: 1; }
+
+.pq-panel {
+    padding: 40px 36px;
+    background: linear-gradient(to right, rgba(70, 8, 4, 0.94), rgba(30, 3, 2, 0.75));
+}
+
+.pq-panel h3 {
+    font-weight: 400;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.15;
+    color: var(--pq-cream);
+    margin-bottom: 18px;
+}
+
+.pq-panel p {
+    font-size: 1.35rem;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.pq-row-reverse .pq-frame { order: 2; }
+.pq-row-reverse .pq-panel {
+    order: 1;
+    background: linear-gradient(to left, rgba(70, 8, 4, 0.94), rgba(30, 3, 2, 0.75));
+}
+
+/* --- Feature-Videos --- */
+.pq-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    max-width: 1100px;
+    margin: 60px auto 50px;
+}
+
+.pq-features figcaption {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 1.25rem;
+    color: var(--pq-cream);
+}
+
+.pq-page .project-tools-heading,
+.pq-page .detail-tool-name { font-family: 'Cinzel', serif; }
+
+/* --- Galerie mit goldener Umrandung --- */
+.pq-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    max-width: 1300px;
+    margin: 45px auto 0;
+}
+
+.pq-gallery img {
+    width: calc((100% - 32px) / 3);
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border: 3px solid var(--pq-gold);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pq-gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(212, 168, 79, 0.65);
+}
+
+.pq-page .btn-back,
+.pq-page .side-back-btn a { font-family: 'Cinzel', serif; }
+
+.pq-page .lightbox-caption { font-family: 'EB Garamond', serif; }
+
+/* --- Mobile --- */
+@media (max-width: 900px) {
+    .pq-row,
+    .pq-features { grid-template-columns: 1fr; }
+    .pq-row-reverse .pq-frame { order: 0; }
+    .pq-row-reverse .pq-panel { order: 1; }
+    .pq-panel { padding: 28px 22px; }
+    .pq-gallery img { width: calc((100% - 16px) / 2); }
+    .pq-hero { padding-left: 14px; padding-right: 14px; }
+    .pq-intro p, .pq-panel p { font-size: 1.15rem; }
+}
+
+@media (max-width: 500px) {
+    .pq-gallery img { width: 100%; }
+}

@@ -7,92 +7,163 @@
 
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/project-detail.css">
+    <link rel="stylesheet" href="../css/polyquest.css">
     <link rel="icon" type="image/png" href="../icon.png">
 
     <script src="../js/script.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 
 </head>
-<body>
+<body class="pq-page">
 
-    <div id="polyquest-bg" class="project-bg"></div>
-    <div class="project-overlay" style="background: rgba(0, 0, 0, 0.7);"></div>
-
-    <main class="battlewall-container">
-        <div class="video-column">
-        <video class="project-gif" autoplay muted loop playsinline poster="../assets/ProjectCover/PolyQuestCover.png">
-            <source src="../assets/PolyQuest/PreviewVideo.mp4" type="video/mp4">
-        </video>
+    <!-- BEREICH 1: Trailer -->
+    <header class="pq-hero">
+        <div class="pq-frame pq-trailer">
+            <iframe src="https://www.youtube-nocookie.com/embed/WvkMwb2uhGE?autoplay=1&mute=1&loop=1&playlist=WvkMwb2uhGE&playsinline=1&rel=0"
+                    title="Poly Quest Trailer"
+                    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
         </div>
 
-        <div class="text-column">
-            <h1>Poly Quest (Work in Progress)</h1>
+        <div class="pq-intro">
+            <h1 class="pq-title">Poly Quest <span>(Work in Progress)</span></h1>
+            <div class="pq-ornament"></div>
+            <h2 class="pq-tagline">Crossplay Multiplayer ARPG (Unity)</h2>
 
-            <div class="project-meta-tags" style="margin-bottom: 20px;">
+            <div class="project-meta-tags pq-tags">
                 <span class="meta-tag">Unity</span>
                 <span class="meta-tag">Crossplay Multiplayer</span>
                 <span class="meta-tag">ARPG</span>
                 <span class="meta-tag">Fishnet</span>
             </div>
 
-            <h3 class="subtitle">Crossplay Multiplayer ARPG (Unity)</h3>
             <p>Poly Quest is a private solo project and a current prototype: an Action-RPG built in Unity that lets players jump into the same session from PC or mobile. Networking runs on Fishnet, synchronizing combat, movement, and world state across every connected client regardless of platform.</p>
             <p>The project covers a lobby-based main menu with character selection, an ARPG character controller tuned for both mobile touch and PC input, and an inventory system that automatically persists to JSON.</p>
         </div>
-    </main>
+    </header>
 
-    <section class="project-tools-section">
-        <h3 class="project-tools-heading">Tools & Technologies</h3>
-        <div class="project-tools-grid">
-            <div class="detail-tool-card">
-                <img src="../assets/Logos/Unity.png" alt="Unity" class="detail-tool-logo">
-                <span class="detail-tool-name">Unity</span>
+    <!-- BEREICH 2: Items & Welt -->
+    <section class="pq-section pq-bg-world" data-gallery>
+        <h2 class="pq-heading">The World</h2>
+        <div class="pq-ornament"></div>
+
+        <div class="pq-row">
+            <div class="pq-frame">
+                <img src="../assets/PolyQuest/130Items.png" alt="Overview of the self-modelled items in Poly Quest" class="zoomable" loading="lazy">
             </div>
-
-            <div class="detail-tool-card">
-                <img src="../assets/Logos/Fishnet.png" alt="Fishnet" class="detail-tool-logo">
-                <span class="detail-tool-name">Fishnet</span>
+            <div class="pq-panel">
+                <h3>Self-Modelled Items</h3>
+                <p>I modelled all of the items in Poly Quest myself, from helmets and armour to weapons, shields and jewellery.</p>
             </div>
+        </div>
 
-            <div class="detail-tool-card">
-                <img src="../assets/Logos/Blender.png" alt="Blender" class="detail-tool-logo">
-                <span class="detail-tool-name">Blender</span>
+        <div class="pq-row pq-row-reverse">
+            <div class="pq-frame">
+                <img src="../assets/PolyQuest/Screenshots/Khilimodhion3.PNG" alt="A ruined village on the Poly Quest map" class="zoomable" loading="lazy">
+            </div>
+            <div class="pq-panel">
+                <h3>A Handcrafted World</h3>
+                <p>The map is completely handcrafted and takes its inspiration from real places.</p>
             </div>
         </div>
     </section>
 
-    <div class="section-divider"></div>
+    <!-- BEREICH 3: Klassen -->
+    <section class="pq-section pq-bg-classes" data-gallery>
+        <h2 class="pq-heading">Your Hero</h2>
+        <div class="pq-ornament"></div>
 
-    <section class="additional-gallery">
-        <div class="gallery-row">
-            <video src="../assets/PolyQuest/MultiplayerSyncing.mp4" class="gallery-media zoomable" autoplay muted loop playsinline data-caption="Crossplay Multiplayer Setup (PC & Mobile) with Fishnet."></video>
-            <p class="gallery-text">Crossplay Multiplayer Setup (PC & Mobile) with Fishnet.</p>
-        </div>
-
-        <div class="gallery-row">
-            <video src="../assets/PolyQuest/MobileFighting.mp4" class="gallery-media zoomable" autoplay muted loop playsinline data-caption="ARPG Character controller with mobile and PC controls."></video>
-            <p class="gallery-text">ARPG Character controller with mobile and PC controls.</p>
-        </div>
-
-        <div class="gallery-row">
-            <video src="../assets/PolyQuest/Inventory.mp4" class="gallery-media zoomable" autoplay muted loop playsinline data-caption="Inventory System with automatic saving in Json Format."></video>
-            <p class="gallery-text">Inventory System with automatic saving in Json Format.</p>
-        </div>
-
-        <div class="gallery-row">
-            <video src="../assets/PolyQuest/MainMenuLowRes.mp4" class="gallery-media zoomable" autoplay muted loop playsinline data-caption="Main Menu with Lobby System and Character Selection."></video>
-            <p class="gallery-text">Main Menu with Lobby System and Character Selection.</p>
+        <div class="pq-row">
+            <div class="pq-frame">
+                <img src="../assets/PolyQuest/Screenshots/Gameplay1.PNG" alt="Lightning abilities in a fight against skeletons" class="zoomable" loading="lazy">
+            </div>
+            <div class="pq-panel">
+                <h3>Six Classes, Your Combination</h3>
+                <p>There are six classes, and each character can combine two of them.</p>
+                <p>You can customise your character completely and change how your abilities work with runes.</p>
+            </div>
         </div>
     </section>
 
-            <!-- Zurück-Button -->
+    <!-- BEREICH 4: Features & Tools -->
+    <section class="pq-section pq-bg-features" data-gallery>
+        <h2 class="pq-heading">Features</h2>
+        <div class="pq-ornament"></div>
+
+        <div class="pq-features">
+            <figure>
+                <div class="pq-frame">
+                    <video src="../assets/PolyQuest/MultiplayerSyncing.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Crossplay Multiplayer Setup (PC & Mobile) with Fishnet."></video>
+                </div>
+                <figcaption>Crossplay Multiplayer Setup (PC & Mobile) with Fishnet.</figcaption>
+            </figure>
+            <figure>
+                <div class="pq-frame">
+                    <video src="../assets/PolyQuest/MobileFighting.mp4" class="zoomable" autoplay muted loop playsinline data-caption="ARPG Character controller with mobile and PC controls."></video>
+                </div>
+                <figcaption>ARPG Character controller with mobile and PC controls.</figcaption>
+            </figure>
+            <figure>
+                <div class="pq-frame">
+                    <video src="../assets/PolyQuest/Inventory.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Inventory System with automatic saving in Json Format."></video>
+                </div>
+                <figcaption>Inventory System with automatic saving in Json Format.</figcaption>
+            </figure>
+            <figure>
+                <div class="pq-frame">
+                    <video src="../assets/PolyQuest/MainMenuLowRes.mp4" class="zoomable" autoplay muted loop playsinline data-caption="Main Menu with Lobby System and Character Selection."></video>
+                </div>
+                <figcaption>Main Menu with Lobby System and Character Selection.</figcaption>
+            </figure>
+        </div>
+
+        <div class="project-tools-section">
+            <h3 class="project-tools-heading">Tools & Technologies</h3>
+            <div class="project-tools-grid">
+                <div class="detail-tool-card">
+                    <img src="../assets/Logos/Unity.png" alt="Unity" class="detail-tool-logo">
+                    <span class="detail-tool-name">Unity</span>
+                </div>
+                <div class="detail-tool-card">
+                    <img src="../assets/Logos/Fishnet.png" alt="Fishnet" class="detail-tool-logo">
+                    <span class="detail-tool-name">Fishnet</span>
+                </div>
+                <div class="detail-tool-card">
+                    <img src="../assets/Logos/Blender.png" alt="Blender" class="detail-tool-logo">
+                    <span class="detail-tool-name">Blender</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEREICH 5: Galerie -->
+    <section class="pq-section pq-bg-media">
+        <h2 class="pq-heading">Media</h2>
+        <div class="pq-ornament"></div>
+
+        <div class="pq-gallery" data-gallery>
+            <img src="../assets/PolyQuest/Screenshots/Gameplay1.PNG" alt="Gameplay screenshot 1" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Gameplay2.PNG" alt="Gameplay screenshot 2" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Gameplay3.PNG" alt="Gameplay screenshot 3" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Gameplay4.PNG" alt="Gameplay screenshot 4" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Mycene.PNG" alt="Mycene" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Khilimodhion.PNG" alt="Khilimodhion" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Khilimodhion2.PNG" alt="Khilimodhion, second view" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Khilimodhion3.PNG" alt="Khilimodhion, third view" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Mountain.PNG" alt="Mountain area" class="zoomable" loading="lazy">
+            <img src="../assets/PolyQuest/Screenshots/Dungeon.PNG" alt="Dungeon" class="zoomable" loading="lazy">
+        </div>
+
+        <!-- Zurück-Button -->
         <div class="button-wrapper back-button-container">
             <a href="../index.html" class="btn-about btn-back">Back to Portfolio</a>
         </div>
+    </section>
 
-        <div id="side-back-button" class="side-back-btn">
-            <a href="../index.html">← Portfolio</a>
-        </div>
+    <div id="side-back-button" class="side-back-btn">
+        <a href="../index.html">← Portfolio</a>
+    </div>
 
 </body>
 </html>

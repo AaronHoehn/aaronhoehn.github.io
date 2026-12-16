@@ -180,7 +180,9 @@
     // Klick auf ein Galerie-Element
     document.addEventListener('click', (e) => {
         if (e.target.matches('.zoomable')) {
-            currentMediaElements = Array.from(document.querySelectorAll('.zoomable'));
+            // Pfeile blättern nur innerhalb der eigenen Galerie, falls eine markiert ist
+            const gallery = e.target.closest('[data-gallery]') || document;
+            currentMediaElements = Array.from(gallery.querySelectorAll('.zoomable'));
             currentIndex = currentMediaElements.indexOf(e.target);
 
             if (modal) {
