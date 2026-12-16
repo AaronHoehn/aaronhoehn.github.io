@@ -158,7 +158,8 @@
             container.appendChild(videoEl);
         } else {
             const imgEl = document.createElement('img');
-            imgEl.src = activeElement.src;
+            // Vorschaubilder verweisen über data-full auf das große Bild
+            imgEl.src = activeElement.dataset.full || activeElement.src;
             imgEl.className = "modal-content";
             imgEl.alt = "Lightbox Ansicht";
             container.appendChild(imgEl);

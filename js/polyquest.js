@@ -1,3 +1,14 @@
+/* Feature-Videos erst laden und abspielen, wenn sie in Sichtweite sind */
+(() => {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(({ target, isIntersecting }) => {
+            if (isIntersecting) target.play().catch(() => {});
+            else target.pause();
+        });
+    }, { rootMargin: '200px' });
+    document.querySelectorAll('.pq-features video').forEach((video) => observer.observe(video));
+})();
+
 /* Poly Quest Trailer: läuft einmal durch und startet mit Ton. Blockiert der Browser
    den Ton, läuft er stumm an und der Ton geht beim ersten Klick / Tastendruck an. */
 (() => {

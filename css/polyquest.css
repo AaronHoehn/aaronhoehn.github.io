@@ -21,7 +21,7 @@
     width: 100%;
     /* Platz lassen, damit das Logo im Cover über dem Video sichtbar bleibt */
     padding: 23vw 20px 60px;
-    background: url('../assets/PolyQuest/PolyQuestCover.png') top center / 100% auto no-repeat #000;
+    background: url('../assets/PolyQuest/web/PolyQuestCover.webp') top center / 100% auto no-repeat #000;
 }
 
 .pq-hero::before {
@@ -43,7 +43,7 @@
     width: 100%;
     aspect-ratio: 1622 / 1080;
     border: none;
-    background: url('../assets/PolyQuest/PolyQuestCover.png') center / cover;
+    background: url('../assets/PolyQuest/web/PolyQuestCover.webp') center / cover;
 }
 
 .pq-intro {
@@ -133,10 +133,10 @@
         #000 100%);
 }
 
-.pq-bg-world    { background-image: url('../assets/PolyQuest/Screenshots/Mycene.PNG'); }
-.pq-bg-classes  { background-image: url('../assets/PolyQuest/Screenshots/Gameplay3.PNG'); }
-.pq-bg-features { background-image: url('../assets/PolyQuest/Screenshots/Dungeon.PNG'); }
-.pq-bg-media    { background-image: url('../assets/PolyQuest/Screenshots/Mountain.PNG'); padding-bottom: 20px; }
+.pq-bg-world    { background-image: url('../assets/PolyQuest/web/Mycene.webp'); }
+.pq-bg-classes  { background-image: url('../assets/PolyQuest/web/Gameplay3.webp'); }
+.pq-bg-features { background-image: url('../assets/PolyQuest/web/Dungeon.webp'); }
+.pq-bg-media    { background-image: url('../assets/PolyQuest/web/Mountain.webp'); padding-bottom: 20px; }
 
 /* --- Verzierter Rahmen (Video & Bilder) --- */
 .pq-frame {
@@ -183,7 +183,7 @@
 }
 
 /* die Item-Übersicht darf nicht beschnitten werden */
-.pq-frame img[src$="130Items.png"] { aspect-ratio: 5 / 4; }
+.pq-frame img[src$="130Items.webp"] { aspect-ratio: 5 / 4; }
 
 /* --- Bild neben Text --- */
 .pq-row {
@@ -260,7 +260,7 @@
 }
 
 /* die Karte soll in der Vorschau nicht beschnitten werden */
-.pq-gallery img[src$="Map.PNG"] {
+.pq-gallery img[src$="Map.webp"] {
     object-fit: contain;
     background: #14100d;
 }
